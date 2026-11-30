@@ -1,6 +1,6 @@
 PhishGuard — Phishing URL Detection System
 
-Course: CYS 502 – Network Security
+Course: CYS 406 – Network Security
 
 Project: Project 2
 
